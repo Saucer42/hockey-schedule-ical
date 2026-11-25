@@ -100,7 +100,8 @@ SUMMARY:Beavers vs Warriors | Rinx 1
 DTSTART;TZID=America/Toronto:20261124T221500
 DTEND;TZID=America/Toronto:20261124T231500
 UID:20261124T221500-Beavers-Warriors@truenorthhockey.com
-DESCRIPTION:Home: Beavers\nAway: Warriors\nRink: Rinx 1
+DESCRIPTION:Home: Beavers\nAway: Warriors\nFinal: Beavers 3 – 1 Warriors
+ \nRink: Rinx 1
 LOCATION:Rinx 1
 END:VEVENT
 BEGIN:VEVENT
