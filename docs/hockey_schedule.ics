@@ -109,7 +109,8 @@ SUMMARY:Beavers @ Boilers | Rinx 3
 DTSTART;TZID=America/Toronto:20261201T211500
 DTEND;TZID=America/Toronto:20261201T221500
 UID:20261201T211500-Boilers-Beavers@truenorthhockey.com
-DESCRIPTION:Home: Boilers\nAway: Beavers\nRink: Rinx 3
+DESCRIPTION:Home: Boilers\nAway: Beavers\nFinal: Boilers 2 – 2 Beavers\n
+ Rink: Rinx 3
 LOCATION:Rinx 3
 END:VEVENT
 BEGIN:VEVENT
