@@ -129,4 +129,60 @@ UID:20261215T220000-Beavers-St_Pats@truenorthhockey.com
 DESCRIPTION:Home: Beavers\nAway: St Pats\nRink: Rinx 4
 LOCATION:Rinx 4
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers @ Icemans | Rinx 2
+DTSTART;TZID=America/Toronto:20261222T203000
+DTEND;TZID=America/Toronto:20261222T213000
+UID:20261222T203000-Icemans-Beavers@truenorthhockey.com
+DESCRIPTION:Home: Icemans\nAway: Beavers\nRink: Rinx 2
+LOCATION:Rinx 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers vs Big O's | Ford PC 3
+DTSTART;TZID=America/Toronto:20270105T223000
+DTEND;TZID=America/Toronto:20270105T233000
+UID:20270105T223000-Beavers-Big_O's@truenorthhockey.com
+DESCRIPTION:Home: Beavers\nAway: Big O's\nRink: Ford PC 3
+LOCATION:Ford PC 3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers vs Warriors | Rinx 1
+DTSTART;TZID=America/Toronto:20270112T211500
+DTEND;TZID=America/Toronto:20270112T221500
+UID:20270112T211500-Beavers-Warriors@truenorthhockey.com
+DESCRIPTION:Home: Beavers\nAway: Warriors\nRink: Rinx 1
+LOCATION:Rinx 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers @ Boilers | Rinx 2
+DTSTART;TZID=America/Toronto:20270119T223000
+DTEND;TZID=America/Toronto:20270119T233000
+UID:20270119T223000-Boilers-Beavers@truenorthhockey.com
+DESCRIPTION:Home: Boilers\nAway: Beavers\nRink: Rinx 2
+LOCATION:Rinx 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers vs St Pats | Ford PC 2
+DTSTART;TZID=America/Toronto:20270126T203000
+DTEND;TZID=America/Toronto:20270126T213000
+UID:20270126T203000-Beavers-St_Pats@truenorthhockey.com
+DESCRIPTION:Home: Beavers\nAway: St Pats\nRink: Ford PC 2
+LOCATION:Ford PC 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers @ Warriors | Bye Week
+DTSTART;TZID=America/Toronto:20270202T120000
+DTEND;TZID=America/Toronto:20270202T130000
+UID:20270202T120000-Warriors-Beavers@truenorthhockey.com
+DESCRIPTION:Home: Warriors\nAway: Beavers\nRink: Bye Week
+LOCATION:Bye Week
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beavers vs Icemans | Rinx 3
+DTSTART;TZID=America/Toronto:20270209T221500
+DTEND;TZID=America/Toronto:20270209T231500
+UID:20270209T221500-Beavers-Icemans@truenorthhockey.com
+DESCRIPTION:Home: Beavers\nAway: Icemans\nRink: Rinx 3
+LOCATION:Rinx 3
+END:VEVENT
 END:VCALENDAR
